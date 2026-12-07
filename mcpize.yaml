@@ -1,0 +1,11 @@
+version: 1
+name: semantic-browser
+runtime: container
+description: Token-efficient browser automation & MCP server with compact @eN semantic DOM snapshots for AI agents and automated QA.
+build:
+  dockerfile: Dockerfile
+startCommand:
+  type: stdio
+  command: node
+  args:
+    - bin/mcp.js
