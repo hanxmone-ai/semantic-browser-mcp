@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Fixture Form — 表单/输入/选择/上传</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 720px; margin: 40px auto; }
+  label { display: block; margin: 10px 0 4px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>测试表单 Fixture</h1>
+<nav>
+  <a href="/form.html">表单</a>
+  <a href="/list.html">长列表</a>
+  <a href="/cookie-login.html">登录态</a>
+  <a href="/upload.html">上传</a>
+</nav>
+
+<form id="demo-form" novalidate>
+  <label for="name">姓名 Name</label>
+  <input id="name" name="name" type="text" placeholder="请输入姓名">
+
+  <label for="email">邮箱 Email</label>
+  <input id="email" name="email" type="email" placeholder="you@example.com">
+
+  <label for="password">密码 Password</label>
+  <input id="password" name="password" type="password" placeholder="至少 8 位">
+
+  <label for="bio">简介 Bio</label>
+  <textarea id="bio" name="bio" placeholder="介绍一下自己"></textarea>
+
+  <label for="country">国家 Country</label>
+  <select id="country" name="country">
+    <option value="CN">China</option>
+    <option value="US">United States</option>
+    <option value="JP">Japan</option>
+  </select>
+
+  <label><input id="agree" name="agree" type="checkbox"> 我同意条款</label>
+
+  <label for="file">上传文件 Upload</label>
+  <input id="file" name="file" type="file" accept=".txt,.pdf,.png">
+
+  <div style="margin-top:16px">
+    <button id="submit" type="submit">提交 Submit</button>
+    <button id="hello" type="button">打招呼 Hello</button>
+    <button id="disabled-btn" type="button" disabled>禁用按钮</button>
+  </div>
+</form>
+
+<h2>结果 Result</h2>
+<pre id="result" data-testid="result">（尚未提交）</pre>
+
+<div class="hidden" id="secret-panel"><p>隐藏面板（不应出现在快照）</p></div>
+
+<script>
+  const form = document.getElementById('demo-form');
+  const result = document.getElementById('result');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const out = {
+      name: fd.get('name'), email: fd.get('email'), password: fd.get('password'),
+      bio: fd.get('bio'), country: fd.get('country'), agree: fd.get('agree'),
+      files: Array.from(document.getElementById('file').files).map((f) => f.name),
+      submittedAt: new Date().toISOString(),
+    };
+    result.textContent = JSON.stringify(out, null, 2);
+    result.dataset.done = 'true';
+  });
+  document.getElementById('hello').addEventListener('click', () => {
+    result.textContent = 'HELLO_CLICKED';
+    result.dataset.done = 'true';
+  });
+</script>
+</body>
+</html>

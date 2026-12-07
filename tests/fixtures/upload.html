@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>文件上传 Fixture</title>
+<style>body{font-family:-apple-system,sans-serif;max-width:640px;margin:40px auto}</style></head>
+<body>
+<h1>文件上传测试</h1>
+<input id="file-input" type="file" multiple accept=".txt,.pdf,.png">
+<button id="upload-btn" type="button">上传 Upload</button>
+<pre id="upload-result" data-testid="upload-result">（尚未上传）</pre>
+<script>
+  document.getElementById('upload-btn').addEventListener('click', async () => {
+    const input = document.getElementById('file-input');
+    const out = document.getElementById('upload-result');
+    if (!input.files.length) { out.textContent = 'NO_FILE'; return; }
+    const fd = new FormData();
+    for (const f of input.files) fd.append('files', f, f.name);
+    const r = await fetch('/api/upload', { method: 'POST', body: fd });
+    const j = await r.json();
+    out.textContent = JSON.stringify(j, null, 2);
+    out.dataset.done = 'true';
+  });
+</script>
+</body></html>

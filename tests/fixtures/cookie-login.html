@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>登录态持久 Fixture</title>
+<style>body{font-family:-apple-system,sans-serif;max-width:640px;margin:40px auto}</style></head>
+<body>
+<h1>登录态测试</h1>
+<p id="status" data-testid="status">加载中…</p>
+<button id="login-btn" type="button">登录 Login</button>
+<button id="logout-btn" type="button">退出 Logout</button>
+<pre id="detail"></pre>
+<script>
+  async function refresh() {
+    const r = await fetch('/api/me', { headers: { 'accept': 'application/json' } });
+    const j = await r.json();
+    document.getElementById('status').textContent = j.loggedIn ? ('已登录 user=' + j.user) : '未登录 Not logged in';
+    document.getElementById('status').dataset.loggedIn = String(j.loggedIn);
+    document.getElementById('detail').textContent = JSON.stringify(j, null, 2);
+  }
+  document.getElementById('login-btn').addEventListener('click', async () => {
+    await fetch('/api/login', { method: 'POST' });
+    await refresh();
+  });
+  document.getElementById('logout-btn').addEventListener('click', async () => {
+    await fetch('/api/logout', { method: 'POST' });
+    await refresh();
+  });
+  refresh();
+</script>
+</body></html>

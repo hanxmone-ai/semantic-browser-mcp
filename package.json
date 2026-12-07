@@ -1,0 +1,38 @@
+{
+  "name": "semantic-browser-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Token-efficient browser automation & MCP server with compact @eN semantic DOM snapshots for AI agents and automated QA.",
+  "type": "commonjs",
+  "license": "MIT",
+  "main": "lib/engine.js",
+  "bin": {
+    "semantic-browser": "./cli.js",
+    "semantic-browser-mcp": "./bin/mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "browser-automation",
+    "ai-agent",
+    "semantic-snapshot",
+    "qa-automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanxmone-ai/semantic-browser-mcp.git"
+  },
+  "homepage": "https://github.com/hanxmone-ai/semantic-browser-mcp#readme",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "mcp": "node ./bin/mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "playwright-core": "^1.52.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

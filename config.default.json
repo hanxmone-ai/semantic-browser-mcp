@@ -1,0 +1,80 @@
+{
+  "profile": "default",
+  "headless": true,
+  "humanize": true,
+  "stealth": true,
+  "chromeChannel": "chrome",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "locale": "en-US",
+  "timezone": "UTC",
+  "proxy": null,
+  "headedHosts": [],
+  "snapshot": {
+    "maxChars": 6000,
+    "maxElements": 150,
+    "includeText": true,
+    "includeRawStats": true,
+    "sameHrefLimit": 3,
+    "sensitive": true,
+    "textBudgetCap": 800,
+    "textBudgetRatio": 0.35,
+    "maxTextBlocks": 20
+  },
+  "actions": {
+    "timeoutMs": 15000,
+    "typeDelay": [
+      30,
+      90
+    ],
+    "hesitation": [
+      40,
+      180
+    ],
+    "mouseSteps": [
+      4,
+      9
+    ]
+  },
+  "login": {
+    "timeoutMs": 60000,
+    "waitTimeoutMs": 180000,
+    "settleMs": 3000
+  },
+  "loginPresets": {},
+  "daemon": {
+    "idleExitMinutes": 0,
+    "connectTimeoutMs": 8000,
+    "startTimeoutMs": 15000
+  },
+  "localModel": {
+    "mode": "off",
+    "endpoint": "http://127.0.0.1:8799/v1",
+    "model": "",
+    "apiKey": "",
+    "timeoutMs": 30000,
+    "maxTokens": 768,
+    "temperature": 0.1,
+    "autostart": false,
+    "snapshotMaxChars": 5000,
+    "gateway": {
+      "endpoint": "http://127.0.0.1:4000/v1",
+      "model": "local",
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "apiKeyFile": ""
+    }
+  },
+  "http": {
+    "host": "127.0.0.1",
+    "port": 8791,
+    "tokenFile": "run/http-token"
+  },
+  "screenshotDir": "shots",
+  "humanLogin": {
+    "browserArgs": [
+      "--start-maximized"
+    ]
+  }
+}
