@@ -5,7 +5,9 @@ description: Token-efficient browser automation & MCP server with compact @eN se
 build:
   dockerfile: Dockerfile
 startCommand:
-  type: stdio
+  type: http
   command: node
   args:
     - bin/mcp.js
+    - --http
+    - --cloud
