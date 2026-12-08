@@ -4,6 +4,18 @@
 
 Instead of sending expensive full-page screenshots (`1,300+` tokens per turn) or megabytes of raw HTML to your LLM, `semantic-browser-mcp` distills any web page into a compact, deterministic **`@eN` accessibility/DOM snapshot** (`200–800` tokens) with section drill-down, table pagination, state diffs, persistent profiles, and direct macOS Chrome driving.
 
+## Free vs Managed
+
+This repo is the full, MIT-licensed engine. The paid options sell different things — not the same file at different prices.
+
+| Option | What you get | Best for |
+| --- | --- | --- |
+| **This repo (free, MIT)** | Full source, self-hosted with `npx semantic-browser-mcp`. No account, no call limits. | Developers who can run Playwright/Chrome themselves. |
+| **MCPize Pro ($9/mo)** | Managed hosted endpoint: no deployment, health checks, updates, 1,000 calls/month (50 free to try). | Teams that want zero ops. |
+| **MCPmarket package (one-time)** | Packaged production workflow + 30 days of setup support + maintained notes. | Teams that want a supported package. |
+
+If you only need the code, use this repo. If you do not want to run the infrastructure, use MCPize. If you need the packaged workflow and setup help, use the MCPmarket package.
+
 ## Key Capabilities
 
 - **Compact `@eN` Semantic Snapshots**: Extracts interactive controls (`link`, `button`, `textbox`, `combobox`, `tab`, etc.), headings, sections (`@sec_X`), and tables (`@tbl_X`) with stable refs.
