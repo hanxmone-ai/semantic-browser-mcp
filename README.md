@@ -15,6 +15,7 @@ This repo is the full, MIT-licensed engine. Every paid option sells a different 
 | **[Apify Actor ($10 / 1k results)](https://apify.com/hanxmone/semantic-web-snapshot)** | Pay-per-event cloud snapshot batch API (`semantic-web-snapshot`), no subscription. | Batch URL crawling and extraction pipelines. |
 | **Agensi Skill ($19 one-time)** | Zero-dependency pure-Python stdlib HTML-to-`@eN` distiller `SKILL.md` bundle (no Node or Playwright needed). | Agent sandboxes needing a lightweight single-script distiller. |
 | **[MCPmarket Pro ($29 one-time)](https://mcpmarket.com/tools/skills/mp-semantic-browser-pro-511732c2)** | Hardened Docker/HTTP production playbook, 2FA/macOS Chrome guardrails, E2E `--diff` QA recipes + 30 days of setup support (`hanxmone@gmail.com`). | Teams deploying into production CI/containers with support. |
+| **[Direct Checkout ($29 one-time)](https://buy.polar.sh/polar_cl_bxe8XEMWfytZ78kO5AjZxVgWE1IjZoiPunEDa2U4S7n)** | Same Pro production playbook v0.0.3 + 30-day support (`support@byteautoai.site`), instant download via [Byte Auto LLC](https://byteautoai.site/). | Direct purchase with VAT/sales-tax invoice via Polar. |
 
 If you want full DIY control, use this repo. If you want zero-ops hosted MCP, use MCPize. If you run batch URL jobs without a subscription, use Apify. If your agent sandbox only has Python stdlib, use the Agensi skill. If you want production Docker/HTTP/QA playbooks with setup support, use MCPmarket Pro.
 
