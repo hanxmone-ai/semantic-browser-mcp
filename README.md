@@ -6,15 +6,17 @@ Instead of sending expensive full-page screenshots (`1,300+` tokens per turn) or
 
 ## Free vs Managed
 
-This repo is the full, MIT-licensed engine. The paid options sell different things — not the same file at different prices.
+This repo is the full, MIT-licensed engine. Every paid option sells a different packaging or runtime — not the same file at different prices.
 
 | Option | What you get | Best for |
 | --- | --- | --- |
-| **This repo (free, MIT)** | Full source, self-hosted with `npx semantic-browser-mcp`. No account, no call limits. | Developers who can run Playwright/Chrome themselves. |
-| **MCPize Pro ($9/mo)** | Managed hosted endpoint: no deployment, health checks, updates, 1,000 calls/month (50 free to try). | Teams that want zero ops. |
-| **MCPmarket package (one-time)** | Packaged production workflow + 30 days of setup support + maintained notes. | Teams that want a supported package. |
+| **This repo (free, MIT)** | Full source, self-hosted with `npx semantic-browser-mcp`. No account, no call limits. | Developers running Playwright/Chrome themselves. |
+| **[MCPize Pro ($9/mo)](https://mcpize.com/mcp/semantic-browser)** | Managed hosted MCP endpoint: zero deployment, health checks, auto-updates, 1,000 calls/month (50 free/mo). | Teams that want hosted zero-ops MCP access. |
+| **[Apify Actor ($10 / 1k results)](https://apify.com/hanxmone/semantic-web-snapshot)** | Pay-per-event cloud snapshot batch API (`semantic-web-snapshot`), no subscription. | Batch URL crawling and extraction pipelines. |
+| **Agensi Skill ($19 one-time)** | Zero-dependency pure-Python stdlib HTML-to-`@eN` distiller `SKILL.md` bundle (no Node or Playwright needed). | Agent sandboxes needing a lightweight single-script distiller. |
+| **[MCPmarket Pro ($29 one-time)](https://mcpmarket.com/tools/skills/mp-semantic-browser-pro-511732c2)** | Hardened Docker/HTTP production playbook, 2FA/macOS Chrome guardrails, E2E `--diff` QA recipes + 30 days of setup support (`byteautoai@163.com`). | Teams deploying into production CI/containers with support. |
 
-If you only need the code, use this repo. If you do not want to run the infrastructure, use MCPize. If you need the packaged workflow and setup help, use the MCPmarket package.
+If you want full DIY control, use this repo. If you want zero-ops hosted MCP, use MCPize. If you run batch URL jobs without a subscription, use Apify. If your agent sandbox only has Python stdlib, use the Agensi skill. If you want production Docker/HTTP/QA playbooks with setup support, use MCPmarket Pro.
 
 ## Key Capabilities
 
