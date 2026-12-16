@@ -4,6 +4,8 @@
 
 Instead of sending expensive full-page screenshots (`1,300+` tokens per turn) or megabytes of raw HTML to your LLM, `semantic-browser-mcp` distills any web page into a compact, deterministic **`@eN` accessibility/DOM snapshot** (`200–800` tokens) with section drill-down, table pagination, state diffs, persistent profiles, and direct macOS Chrome driving.
 
+**Demo (3 min):** [A screenshot costs 1,728 tokens. A snapshot costs 160.](https://youtu.be/WgeEUFlU6b4) — live 5-step form flow, 129k-char API docs drill-down, and human-in-the-loop 2FA handoff.
+
 ## Free vs Managed
 
 This repo is the full, MIT-licensed engine. Every paid option sells a different packaging or runtime — not the same file at different prices.
