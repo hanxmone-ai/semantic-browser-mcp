@@ -21,6 +21,11 @@ This repo is the full, MIT-licensed engine. Every paid option sells a different 
 
 If you want full DIY control, use this repo. If you want zero-ops hosted MCP, use MCPize. If you run batch URL jobs without a subscription, use Apify. If your agent sandbox only has Python stdlib, use the Agensi skill. If you want production Docker/HTTP/QA playbooks with setup support, use MCPmarket Pro.
 
+**Need a custom browser-agent pipeline, 2FA handoff, or n8n/Playwright Docker hardening?**
+I take fixed-scope, async engineering engagements ($300–$1,500, written spec + recorded demo). Email `support@byteautoai.site` with your target workflow and error logs.
+
+**Live n8n Example:** [Extract Dynamic Web Pages to JSON for n8n & AI Workflows](https://apify.com/hanxmone/semantic-web-snapshot/examples/n8n-dynamic-page-to-json) · [Home Services AI Front-Desk n8n Kit ($59)](https://buy.polar.sh/polar_cl_HychNHd9sLVeQCtGeTwZs89jfx404OJ75YSKG03EqiX)
+
 ## Key Capabilities
 
 - **Compact `@eN` Semantic Snapshots**: Extracts interactive controls (`link`, `button`, `textbox`, `combobox`, `tab`, etc.), headings, sections (`@sec_X`), and tables (`@tbl_X`) with stable refs.
