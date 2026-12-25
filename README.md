@@ -1,5 +1,7 @@
 # Semantic Browser MCP
 
+[![Semantic Browser MCP MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/hanxmone-ai/semantic-browser-mcp/badges/score.svg)](https://glama.ai/mcp/servers/hanxmone-ai/semantic-browser-mcp)
+
 **Token-efficient browser automation and Model Context Protocol (MCP) server for AI agents and automated QA.**
 
 Instead of sending expensive full-page screenshots (`1,300+` tokens per turn) or megabytes of raw HTML to your LLM, `semantic-browser-mcp` distills any web page into a compact, deterministic **`@eN` accessibility/DOM snapshot** (`200–800` tokens) with section drill-down, table pagination, state diffs, persistent profiles, and direct macOS Chrome driving.
