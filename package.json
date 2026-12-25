@@ -2,6 +2,7 @@
   "name": "semantic-browser-mcp",
   "version": "0.1.0",
   "private": false,
+  "mcpName": "io.github.hanxmone-ai/semantic-browser-mcp",
   "description": "Token-efficient browser automation & MCP server with compact @eN semantic DOM snapshots for AI agents and automated QA.",
   "type": "commonjs",
   "license": "MIT",
@@ -10,6 +11,16 @@
     "semantic-browser": "./cli.js",
     "semantic-browser-mcp": "./bin/mcp.js"
   },
+  "files": [
+    "bin/",
+    "lib/",
+    "cli.js",
+    "config.default.json",
+    "SKILL.md",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "mcp",
     "model-context-protocol",

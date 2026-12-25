@@ -1,0 +1,13 @@
+# Smithery configuration file
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: 'node',
+      args: ['bin/mcp.js'],
+      env: {}
+    })
+  exampleConfig: {}

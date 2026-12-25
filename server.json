@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hanxmone-ai/semantic-browser-mcp",
+  "title": "Semantic Browser MCP",
+  "description": "Token-efficient browser automation and MCP server with compact @eN semantic DOM snapshots for AI agents and automated QA.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/hanxmone-ai/semantic-browser-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "semantic-browser-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
