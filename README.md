@@ -37,6 +37,28 @@ I take fixed-scope, async engineering engagements ($300–$1,500, written spec +
   2. **Real Chrome Direct Mode (macOS)**: Drive your already-logged-in Chrome window via Apple Events (`browser_real` / `browser_real_run`) with batch multi-step execution (`act` + `includeState`) in one round trip.
 - **MCP Server + CLI**: Works over `stdio` (Claude Desktop, Cursor, Codex, Antigravity) or localhost-only `streamable-http` (`127.0.0.1:8791` with auto-generated 600-mode Bearer token).
 
+## Tools
+
+- `browser_open` - Open a URL in the managed browser (reusing the current tab when already open) with a persistent profile and return the final URL and title.
+- `browser_state` - Return a compact `@eN` semantic DOM/accessibility snapshot of the active page with interactive elements, sections (`@sec_X`), tables (`@tbl_X`), readable text, and optional diff mode.
+- `browser_see` - Run goal-driven page understanding with a local small model over the compact snapshot, returning a short summary, key facts, and up to 5 suggested `@eN` actions.
+- `browser_click` - Click an interactive element by its `@eN` ref from the most recent `browser_state` snapshot (with optional humanized mouse movement).
+- `browser_type` - Focus an input or textarea by its `@eN` ref and type text (with optional clear-first, submit, and humanized typing delay).
+- `browser_press` - Press a keyboard key (such as `Enter`, `Escape`, `Tab`, or `ArrowDown`) on the currently focused element.
+- `browser_upload` - Attach existing local files (by absolute path) to a file input identified by its `@eN` ref.
+- `browser_screenshot` - Capture a PNG screenshot of the active page to disk and return only the saved file path and dimensions (no inline base64).
+- `browser_eval` - Evaluate a JavaScript expression in the active page and return compact JSON/text output.
+- `browser_tabs` - List open tabs in the managed browser with index, URL, title, and active flag.
+- `browser_status` - Check whether the local browser daemon and browser process are running, active profile, and last launch latency without launching Chrome.
+- `browser_login` - Open a visible (headed) browser window so a human can complete 2FA, login, or verification gates manually without headless loops.
+- `browser_login_status` - Inspect whether the current page appears logged in and whether an anti-bot or human-verification challenge is present.
+- `browser_close` - Close the managed browser window while keeping the daemon running and preserving persistent login profiles.
+- `browser_real` - Drive an already-logged-in daily Chrome window directly via Apple Events and injected JS (`info`, `tabs`, `focus`, `open`, `state`, `click`, `type`, `press`, `upload`, `screenshot`, `eval`; macOS Real Chrome).
+- `browser_real_run` - Execute a multi-step sequence of actions (`state`, `act`, `click`, `type`, `upload`, `sleep`, etc.) in one call against the daily Chrome window (macOS Real Chrome fast path).
+- `browser_real_info` - Read-only status check for Chrome version, windows, active tab, and Apple Events JavaScript setting (macOS Real Chrome).
+- `browser_real_tabs` - Read-only list of open tabs in the already-logged-in daily Chrome window (macOS Real Chrome).
+- `browser_real_state` - Read-only `@eN` semantic snapshot with sections and table pagination from the already-logged-in daily Chrome window (macOS Real Chrome).
+
 ## Quick Start
 
 ```bash
@@ -58,17 +80,12 @@ node cli.js click @e1
 {
   "mcpServers": {
     "semantic-browser": {
-      "command": "node",
-      "args": ["/path/to/semantic-browser-mcp/bin/mcp.js"]
+      "command": "npx",
+      "args": ["-y", "semantic-browser-mcp"]
     }
   }
 }
 ```
-
-### Exposed MCP Tools
-
-- **Managed Browser**: `browser_open`, `browser_state`, `browser_see`, `browser_click`, `browser_type`, `browser_press`, `browser_upload`, `browser_screenshot`, `browser_eval`, `browser_tabs`, `browser_status`, `browser_login`, `browser_login_status`, `browser_close`
-- **Real Chrome Direct (macOS)**: `browser_real`, `browser_real_info`, `browser_real_tabs`, `browser_real_state`, `browser_real_run`
 
 ## Intended Use & Compliance
 
