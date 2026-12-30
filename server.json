@@ -3,7 +3,7 @@
   "name": "io.github.hanxmone-ai/semantic-browser-mcp",
   "title": "Semantic Browser MCP",
   "description": "Token-efficient browser automation MCP server using compact @eN DOM snapshots for AI agents & QA.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "repository": {
     "url": "https://github.com/hanxmone-ai/semantic-browser-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "semantic-browser-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }

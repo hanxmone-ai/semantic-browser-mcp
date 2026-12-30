@@ -1,6 +1,6 @@
 {
   "name": "semantic-browser-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "mcpName": "io.github.hanxmone-ai/semantic-browser-mcp",
   "description": "Token-efficient browser automation & MCP server with compact @eN semantic DOM snapshots for AI agents and automated QA.",
